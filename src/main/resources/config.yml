@@ -1,0 +1,20 @@
+# ==========================================================
+#   PyHopperLimiter Configuration
+# ==========================================================
+# max-hoppers-per-chunk: The maximum number of hoppers allowed in a single chunk.
+#   Note: If a player has the "pyhopperlimiter.bypass" permission,
+#   they will NOT be affected by this limit. (e.g. server owners, admins)
+#
+# cooldown-millis: The cooldown time (in milliseconds) before a player
+#   can see the limit message again. Prevents spam when trying to place
+#   too many hoppers in a short time.
+# ==========================================================
+
+max-hoppers-per-chunk: 10
+cooldown-millis: 2000
+
+messages:
+  limit-reached: "&cYou have reached the limit of %limit% hoppers in this chunk!"
+  cooldown: "&ePlease wait a moment before trying again!"
+  no-permission: "&cYou dont have permission to use this command!"
+  reload-success: "&aPyHopperLimiter config has been reloaded!"

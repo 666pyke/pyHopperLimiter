@@ -1,0 +1,23 @@
+name: pyHopperLimiter
+version: '${project.version}'
+main: pyke.pyhopperlimiter.PyHopperLimiter
+api-version: '1.21'
+author: 666pyke
+description: "Limit the ammount of Hoppers players can place in a Chunk"
+
+commands:
+  hopperlimiter:
+    description: "Info and reload command for PyHopperLimiter"
+    usage: "/hopperlimiter [reload]"
+    aliases: [hl, hlimiter]
+    permission: pyhopperlimiter.reload
+
+permissions:
+
+  pyhopperlimiter.reload:
+    description: "Allows the player to reload the plugin"
+    default: op
+
+  pyhopperlimiter.bypass:
+    description: "Allows the player to place multiple hoppers in a chunk."
+    default: op
